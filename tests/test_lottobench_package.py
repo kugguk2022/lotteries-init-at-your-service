@@ -1,8 +1,20 @@
 from __future__ import annotations
 
+from importlib.metadata import requires
+
 import pytest
+from packaging.requirements import Requirement
 
 import lottobench
+
+
+def test_crowd_fitting_scipy_dependency_is_available_without_extras():
+    requirements = [Requirement(value) for value in requires("lottobench")]
+    assert any(
+        requirement.name == "scipy"
+        and (requirement.marker is None or requirement.marker.evaluate({"extra": ""}))
+        for requirement in requirements
+    ), "Crowd fitting needs SciPy in the base install, not only an optional extra"
 
 
 @pytest.mark.parametrize(

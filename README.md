@@ -232,3 +232,7 @@ make check PYTHON=python
 This runs core linting, tests, an offline end-to-end journey, and wheel/source-distribution checks.
 Publishing instructions are in [docs/PUBLISHING.md](docs/PUBLISHING.md); limitations are maintained
 in the [wiki](docs/wiki/Home.md).
+
+## Revisiting notes
+
+- [revisiting notes](https://share.gemini.google/rzfGb4OHfxx5)

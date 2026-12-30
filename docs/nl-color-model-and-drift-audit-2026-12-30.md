@@ -64,6 +64,12 @@ dependence. A fair draw still gives any B distinct legal tickets exactly
 `B / 8,145,060` probability of matching all six numbers. A new prospective period
 is needed before claiming a durable advantage on the chosen coverage metric.
 
+In particular, **20/42 is not a forecast of a 47.6% future hit rate**. Under fair
+six-from-45 draws, one ticket has a 2.3834% chance of at least three main matches.
+The union bound caps any 12-ticket portfolio at 28.6009% per draw, regardless of
+its construction. The observed 20/42 therefore includes substantial sample
+variation; diversification cannot justify extrapolating that rate.
+
 ## What the color model actually knows
 
 The [official post-February-2025 rules](https://lotto.nederlandseloterij.nl/nieuw)

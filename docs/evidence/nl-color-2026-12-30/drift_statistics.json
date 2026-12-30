@@ -1,0 +1,74 @@
+{
+  "euromillions": {
+    "rows": 2011,
+    "cutoff": "2026-12-29",
+    "reference_draws": 26,
+    "current_draws": 26,
+    "tests": [
+      {
+        "game": "euromillions",
+        "feature": "number_marginals",
+        "p_raw": 0.2924,
+        "statistic": 0.3816568047337279,
+        "p_holm": 1.0
+      },
+      {
+        "game": "euromillions",
+        "feature": "main_sum",
+        "p_raw": 0.4385,
+        "statistic": 7.115384615384613,
+        "p_holm": 1.0
+      },
+      {
+        "game": "euromillions",
+        "feature": "odd_count",
+        "p_raw": 0.6498,
+        "statistic": 0.1923076923076925,
+        "p_holm": 1.0
+      },
+      {
+        "game": "euromillions",
+        "feature": "numbers_le31",
+        "p_raw": 0.4714,
+        "statistic": 0.26923076923076916,
+        "p_holm": 1.0
+      }
+    ]
+  },
+  "nl-lotto": {
+    "rows": 68,
+    "cutoff": "2026-12-26",
+    "reference_draws": 13,
+    "current_draws": 13,
+    "tests": [
+      {
+        "game": "nl-lotto",
+        "feature": "number_marginals",
+        "p_raw": 0.9433,
+        "statistic": 0.5562130177514794,
+        "p_holm": 1.0
+      },
+      {
+        "game": "nl-lotto",
+        "feature": "main_sum",
+        "p_raw": 0.8395,
+        "statistic": 3.1538461538461604,
+        "p_holm": 1.0
+      },
+      {
+        "game": "nl-lotto",
+        "feature": "odd_count",
+        "p_raw": 0.7494,
+        "statistic": 0.23076923076923084,
+        "p_holm": 1.0
+      },
+      {
+        "game": "nl-lotto",
+        "feature": "numbers_le31",
+        "p_raw": 0.3732,
+        "statistic": 0.4615384615384617,
+        "p_holm": 1.0
+      }
+    ]
+  }
+}

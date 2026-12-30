@@ -1,0 +1,33 @@
+{
+  "version": "nl-color-coverage-v1",
+  "jackpot_state": {
+    "target_draw_date": "2027-01-02",
+    "history_cutoff": "2026-12-26",
+    "possible_black_balls": [
+      0,
+      1,
+      6,
+      11
+    ],
+    "yellow_probability_interval": [
+      0.08333333333333333,
+      1.0
+    ],
+    "exact": false,
+    "unobserved_events_or_completeness_flags": 16,
+    "scope": "next_primary_draw_only; not jackpot-win probability for these tickets"
+  },
+  "unique_pairs": 971,
+  "unique_triples": 2000,
+  "pool_size": 4096,
+  "number_forecast_uses_color": false,
+  "fair_draw_full_match_probability": 1.2277380399898834e-05,
+  "realized_roi": null,
+  "promotion_status": "research_only",
+  "target_draw_date": "2027-01-02",
+  "history_cutoff": "2026-12-26",
+  "ticket_sha256": "56cafbfcde223f04efc4d335fed6f5c665820bdfffce7b798a4edaa1eb275a85",
+  "seed": 13417739463240541346,
+  "publication_status": "AWAITING_PUBLIC_TIMESTAMP_VERIFICATION",
+  "scope": "primary_draw_only; second Super Saturday draw excluded"
+}
